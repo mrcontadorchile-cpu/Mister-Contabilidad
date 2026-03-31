@@ -1,0 +1,55 @@
+name: mister_contabilidad
+description: Mister Contabilidad — Módulo de contabilidad chilena para Mister ERP
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.11.1"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase
+  supabase_flutter: ^2.8.0
+
+  # UI
+  google_fonts: ^6.2.1
+  lucide_icons: ^0.257.0
+
+  # Red
+  http: ^1.2.2
+
+  # Reportes
+  pdf: ^3.11.0
+  printing: ^5.13.2
+  excel: ^4.0.6
+  share_plus: ^10.1.4
+
+  # Utilidades
+  path_provider: ^2.1.5
+  shared_preferences: ^2.3.3
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
